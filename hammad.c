@@ -15,6 +15,7 @@ int main()
             l = s;
             s = r;
             //hammad
+            //bokachoda
         }
     } while (r != 0);
     return 0;
