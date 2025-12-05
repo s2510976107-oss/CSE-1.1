@@ -14,6 +14,7 @@ int main()
         {
             l = s;
             s = r;
+            //hammad
         }
     } while (r != 0);
     return 0;
